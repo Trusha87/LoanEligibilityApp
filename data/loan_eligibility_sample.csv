@@ -1,0 +1,6 @@
+Gender,Married,Dependents,Self_Employed,LoanAmount,Loan_Amount_Term,Credit_History,Loan_Approved
+Male,Yes,0,No,100,360,1,1
+Female,No,1,Yes,200,360,0,0
+Male,Yes,2,No,150,180,1,1
+Female,No,0,No,250,360,1,1
+Male,Yes,1,Yes,180,120,0,0
